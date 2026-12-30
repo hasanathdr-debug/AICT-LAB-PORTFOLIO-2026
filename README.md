@@ -12,18 +12,18 @@ This contains all of my task of aict lab
 ## Contents
 
 ### MS Word
-- Lab_Task_1: Formatted Word document
+- Lab_Task_1:
 
 ### MS Excel
-- Lab_Task_2(i): Excel spreadsheet with data and formulas
-- Lab_Task_2(ii): Excel spreadsheet with charts and analysis
+- Lab_Task_2(i):
+- Lab_Task_2(ii):
 
 ### Snap! Programming
-- Lab_Task_3: Introductory Snap programming task
-- Lab_Task_4(i): Snap programming task, part 1
-- Lab_Task_4(ii): Snap programming task, part 2
-- Lab_Task_5: Snap programming task
-- Lab_Task_6: Snap programming task
+- Lab_Task_3: 
+- Lab_Task_4(i): 
+- Lab_Task_4(ii):
+- Lab_Task_5:
+- Lab_Task_6: 
 
 ## Tools Used
 - MS Word
